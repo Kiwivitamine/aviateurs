@@ -34,7 +34,6 @@ wikidata_uri TEXT);
 --DROP INDEX idx_person;
 CREATE UNIQUE INDEX idx_person ON person(wikidata_uri);
 
-
 /*
  * !!! After creating a new table refresh the connection 
  * to the database or close and reopen it 
